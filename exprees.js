@@ -9,15 +9,15 @@ app.get("/student",(req,res)=>{
     res.send(data.student);
 });
 
-// app.get(("/"),(req,res)=>{
-//     res.send("helloooo");
-// });
-// app.get("/name", (req,res)=> {
-//     res.send("skand");
-// });
-// app.post("/page",(req,res)=>{
-//     res.send("this is my page.")
-// });
+app.get(("/"),(req,res)=>{
+    res.send("helloooo");
+});
+app.get("/name", (req,res)=> {
+    res.send("skand");
+});
+app.post("/page",(req,res)=>{
+    res.send("this is my page.")
+});
 app.listen(3000, () => {
     console.log("server started at 3000")
 });  

@@ -11,7 +11,7 @@ const user = [
   },
   {
     name: "skand",
-    age: "23",
+    age: "22",
     course: "mca",
   },
 ];
